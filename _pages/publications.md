@@ -3,8 +3,19 @@ title: "Publications [(Google Scholar Profile)](https://scholar.google.com/citat
 permalink: /publications/
 author_profile: true
 ---
+
+<b>[Leveraging Data Symmetries to Select an Optimal Subset of Training Data under Label Noise](https://neurips.cc/virtual/2026/loc/sydney/poster/151105)</b> <br> 
+<b>Kumar Shubham</b>,Pavan Karjol, Kiran M K, Prathosh AP<br><b><i> Neural Information Processing Systems (NeurIPS)</i>. 2026</b> <br>
+
+<b>[Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection](https://iclr.cc/virtual/2026/poster/10008494)</b> <br> 
+<b>Kumar Shubham</b>, Nishant Sharma, Karn Tiwari, Prathosh AP<br><b><i> International Conference on Learning Representation (ICLR)</i>. 2026</b> <br>
+
+
+<b>[An Efficient Subset Selection Strategy Using Text-Guided Data Attribution to Mitigate Simplicity Bias]((https://openreview.net/forum?id=zZ5YundT95))</b> <br> 
+<b>Kumar Shubham</b>, Pranav Sastry, Prathosh AP<br><b><i> Transaction on Machine Lerning Research (TMLR)</i>. 2026</b> <br>
+
 <b>[WISER: Weak Supervision and Supervised Representation Learning to Improve Drug Response Prediction in Cancer](https://icml.cc/virtual/2024/poster/34824)</b> <br> 
-<b>Kumar Shubham</b>, Aishwarya Jayagopal, Syed Danish, Prathosh AP · Vaibhav Rajan<br><b><i> International Conference on Macine Learning(ICML)</i>. 2024</b> <br>
+<b>Kumar Shubham</b>, Aishwarya Jayagopal, Syed Danish, Prathosh AP · Vaibhav Rajan<br><b><i> International Conference on Macine Learning (ICML)</i>. 2024</b> <br>
 
 <b>[Fusing Conditional Submodular GAN and Programmatic Weak Supervision](https://ojs.aaai.org/index.php/AAAI/article/view/29423/30685)</b> <br> 
 <b>Kumar Shubham</b>, Pranav Sastry, AP Prathosh <br><b><i> AAAI(Main Track)</i>. 2024</b> <br>
